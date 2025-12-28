@@ -3,7 +3,7 @@ const http = require('http');
 
 
 let students = [
-  {name: "Eyob",  id : 1}, { name: "Abebe", id: 2 },{name: "Fekadu", id: 3}
+  {name: "Eyoba",  id : 1}, { name: "Abebe", id: 2 },{name: "Fekadu", id: 3}
 ];
 let newStudent = {};
 

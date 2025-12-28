@@ -5,7 +5,7 @@ const server = http.createServer((req,res) => {
 	
 	if(req.method == "GET" && req.url == "/"){
 		res.writeHead(200,{'content-type':'text/plain'});
-		res.end("Welcome to the page");
+		res.end("Welcome to this page");
 	}
 	else if(req.method == "GET" && req.url== "/info"){
 		res.writeHead(200,{'content-type':'text/plain'});

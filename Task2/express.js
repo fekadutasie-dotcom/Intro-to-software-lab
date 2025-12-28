@@ -5,9 +5,9 @@ const PORT = 3000;
 const students = [{
   name: "Kasahun",id: 1, department : "Civil"
 }, {
-  name: "Abebe",id: 2, department : "Mining"
+  name: "Abebech",id: 2, department : "Mining"
 },{
-  name: "Alemnesh",id: 3, department : "Environmental"
+  name: "Alemneh",id: 3, department : "Environmental"
 }];
 
 
